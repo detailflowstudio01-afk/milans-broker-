@@ -1,0 +1,25 @@
+{
+  "name": "eur-broker",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "EUR Broker – multi-user Strategy 1 trading engine (Deriv real data, simulated execution, Supabase)",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "bot": "tsx --env-file=.env src/server/main.ts",
+    "bot:watch": "tsx watch --env-file=.env src/server/main.ts",
+    "cli": "tsx --env-file=.env src/server/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  }
+}
